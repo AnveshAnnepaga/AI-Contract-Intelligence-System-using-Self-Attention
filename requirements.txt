@@ -1,0 +1,14 @@
+# Data Analysis & Visualization
+pandas
+matplotlib
+seaborn
+jupyter
+
+# Machine Learning & Deep Learning
+tensorflow
+keras
+scikit-learn
+numpy
+
+# Deployment
+streamlit
